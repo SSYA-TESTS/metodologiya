@@ -106,7 +106,7 @@ body .hero h1{font-size:clamp(28px,3vw,38px)!important;line-height:1.1!important
 <dialog id="profileDialog" aria-labelledby="profileTitle"><form id="profileForm"><h2 id="profileTitle">Сведения об участнике</h2><p class="small muted">Заполните все поля для продолжения.</p><label class="field">Ф.И.О.<input id="reportName" type="text" maxlength="120" autocomplete="name" required></label><label class="field">Курс<input id="reportCourse" type="text" maxlength="30" required></label><label class="field">Группа<input id="reportGroup" type="text" maxlength="120" required></label><div class="row"><button id="profileCancel" type="button">Вернуться</button><button class="primary" type="submit">Продолжить</button></div></form></dialog>
 <dialog id="shareDialog" aria-labelledby="shareTitle"><div class="row spread"><h2 id="shareTitle">Отправить PDF</h2><button id="shareClose" type="button" aria-label="Закрыть отправку"><span data-icon="close"></span></button></div><div class="pdf-preview"><img id="pdfPreview" hidden alt="Предварительный просмотр PDF с результатом теста"></div><p id="pdfFilename"></p><div class="share-actions"><button id="telegramSend" class="telegram-send" type="button" disabled><span data-icon="telegram"></span>Отправить PDF в Telegram</button><button id="pdfDownload" type="button" disabled><span data-icon="download"></span>Скачать PDF</button><button id="pdfRetry" type="button" hidden>Повторить подготовку PDF</button></div><p class="share-help">В меню отправки выберите Telegram, затем получателя. Если передача файлов недоступна, PDF сохранится на устройство. Прикрепите его через скрепку в нужном чате.</p><p id="shareStatus" role="status" aria-live="polite"></p></dialog>
 <script id="bank" type="application/json">{
- "version": "theme2-v2",
+ "version": "theme2-v3",
  "title": "Методология, метод и методика: виды и этапы научного исследования",
  "sections": [
   "Чем различаются методология, метод и методика",
@@ -183,7 +183,7 @@ body .hero h1{font-size:clamp(28px,3vw,38px)!important;line-height:1.1!important
    "id": "t2-03",
    "block": 1,
    "type": "single",
-   "prompt": "Как называют подробно описанный порядок исследовательских действий?",
+   "prompt": "Как называется подробно описанный порядок исследовательских действий?",
    "options": [
     "Теория",
     "Проблема",
@@ -198,19 +198,19 @@ body .hero h1{font-size:clamp(28px,3vw,38px)!important;line-height:1.1!important
    "id": "t2-04",
    "block": 1,
    "type": "match",
-   "prompt": "Соотнесите значения слова «организация» с примерами.",
+   "prompt": "Соотнесите уровни методологии с их содержанием.",
    "options": [
     [
-     "Порядок",
-     "Согласованность частей текста"
+     "Философский",
+     "Общие взгляды на мир и познание"
     ],
     [
-     "Действия",
-     "Подготовка научной конференции"
+     "Общенаучный",
+     "Методы, общие для разных наук"
     ],
     [
-     "Объединение людей",
-     "Университет"
+     "Частный",
+     "Приёмы отдельной научной дисциплины"
     ]
    ],
    "correct": [
@@ -218,7 +218,7 @@ body .hero h1{font-size:clamp(28px,3vw,38px)!important;line-height:1.1!important
     1,
     2
    ],
-   "explanation": "Под организацией понимают согласованность частей, наведение порядка или объединение людей.",
+   "explanation": "Уровни методологии различаются по широте применения научных принципов и методов.",
    "source": "Тема 2, раздел I"
   },
   {
@@ -260,7 +260,7 @@ body .hero h1{font-size:clamp(28px,3vw,38px)!important;line-height:1.1!important
    "id": "t2-07",
    "block": 1,
    "type": "single",
-   "prompt": "Каким методом изучают происхождение и родство языков?",
+   "prompt": "Каким методом изучают историю и родство языков?",
    "options": [
     "Структурным",
     "Стилистическим",
@@ -344,7 +344,7 @@ body .hero h1{font-size:clamp(28px,3vw,38px)!important;line-height:1.1!important
    "options": [
     [
      "Фундаментальное исследование",
-     "Открытие новых закономерностей"
+     "Получение новых знаний о закономерностях"
     ],
     [
      "Прикладное исследование",
@@ -387,7 +387,7 @@ body .hero h1{font-size:clamp(28px,3vw,38px)!important;line-height:1.1!important
     "На числе участников",
     "На частоте ответов",
     "На доле опрошенных",
-    "На особенностях переживаний человека"
+    "На особенностях опыта отдельного человека"
    ],
    "correct": 3,
    "explanation": "При качественном подходе подробно изучают индивидуальный опыт человека.",
@@ -427,7 +427,7 @@ body .hero h1{font-size:clamp(28px,3vw,38px)!important;line-height:1.1!important
    "id": "t2-16",
    "block": 2,
    "type": "single",
-   "prompt": "Как называют длительное исследование с повторной проверкой одних и тех же участников?",
+   "prompt": "Как называют длительное наблюдение за одними и теми же участниками?",
    "options": [
     "Лонгитюдным",
     "Одномоментным",
@@ -489,35 +489,33 @@ body .hero h1{font-size:clamp(28px,3vw,38px)!important;line-height:1.1!important
    "id": "t2-19",
    "block": 2,
    "type": "single",
-   "prompt": "Кто изучал развитие детской речи и вёл дневник наблюдений за своим сыном?",
+   "prompt": "По какому признаку различают срез и лонгитюдное исследование?",
    "options": [
-    "Е.Д. Поливанов",
-    "А.Н. Гвоздев",
-    "Ю.С. Степанов",
-    "А.С. Мельничук"
+    "По числу участников",
+    "По времени наблюдения",
+    "По глубине изучения",
+    "По цели работы"
    ],
    "correct": 1,
-   "explanation": "Языковед А.Н. Гвоздев вёл дневник наблюдений за речью своего сына.",
+   "explanation": "При срезе изучают состояние явления в один момент, при лонгитюдном исследовании наблюдают изменения во времени.",
    "source": "Тема 2, раздел II"
   },
   {
    "id": "t2-20",
    "block": 2,
    "type": "multi",
-   "prompt": "Выберите три общих требования к научной работе.",
+   "prompt": "Выберите два примера готовых продуктов научной разработки.",
    "options": [
-    "Ясная постановка вопроса",
-    "Обязательный лабораторный опыт",
-    "Проверка результатов",
-    "Честное описание работы",
-    "Обязательное анкетирование"
+    "Научная гипотеза",
+    "Учебное пособие",
+    "Закон природы",
+    "Компьютерная программа"
    ],
    "correct": [
-    0,
-    2,
+    1,
     3
    ],
-   "explanation": "В любой науке исследователь ясно ставит вопрос, проверяет результаты и честно описывает выполненную работу.",
+   "explanation": "К готовым продуктам разработки относятся пособия и программы, созданные на основе научных знаний.",
    "source": "Тема 2, раздел II"
   },
   {
@@ -581,35 +579,35 @@ body .hero h1{font-size:clamp(28px,3vw,38px)!important;line-height:1.1!important
    "id": "t2-24",
    "block": 3,
    "type": "multi",
-   "prompt": "Выберите три действия при подготовке собранного материала к анализу.",
+   "prompt": "Выберите три составляющие фазы проектирования исследования.",
    "options": [
-    "Удаление случайных повторов записи",
-    "Выбор темы исследования",
-    "Исправление опечаток в записях",
-    "Формулировка научной проблемы",
-    "Нумерация примеров"
+    "Проблема исследования",
+    "Итоговые выводы",
+    "Цель работы",
+    "Результаты проверки гипотезы",
+    "Гипотеза исследования"
    ],
    "correct": [
     0,
     2,
     4
    ],
-   "explanation": "Перед анализом исследователь убирает случайные повторы, исправляет опечатки в записях и нумерует примеры.",
+   "explanation": "При проектировании исследователь ставит проблему, определяет цель и выдвигает гипотезу.",
    "source": "Тема 2, раздел III"
   },
   {
    "id": "t2-25",
    "block": 3,
    "type": "single",
-   "prompt": "Где исследователь регулярно записывает выполненные действия и принятые решения?",
+   "prompt": "Как называется каждая из трёх крупных частей научной работы: проектирование, проведение, оценка?",
    "options": [
-    "В списке литературы",
-    "В оглавлении работы",
-    "В предметном указателе",
-    "В рабочем дневнике"
+    "Задача",
+    "Процедура",
+    "Приём",
+    "Фаза"
    ],
    "correct": 3,
-   "explanation": "В рабочем дневнике фиксируют дату, выполненные действия и причины принятых решений.",
+   "explanation": "Фазой называют крупную часть научной работы, в пределах которой выделяют отдельные этапы.",
    "source": "Тема 2, раздел III"
   },
   {
@@ -631,19 +629,19 @@ body .hero h1{font-size:clamp(28px,3vw,38px)!important;line-height:1.1!important
    "id": "t2-27",
    "block": 3,
    "type": "match",
-   "prompt": "Соотнесите исследователей с их вкладом в изучение линейного письма Б.",
+   "prompt": "Соотнесите понятия научной работы с их определениями.",
    "options": [
     [
-     "А. Эванс",
-     "Раскопки на острове Крит"
+     "План",
+     "Намеченный порядок работы"
     ],
     [
-     "Э. Кобер",
-     "Составление первоначальной сетки знаков"
+     "Материал",
+     "Сведения, собранные для изучения"
     ],
     [
-     "М. Вентрис",
-     "Определение языка древних табличек"
+     "Источник",
+     "То, откуда получены сведения"
     ]
    ],
    "correct": [
@@ -651,40 +649,40 @@ body .hero h1{font-size:clamp(28px,3vw,38px)!important;line-height:1.1!important
     1,
     2
    ],
-   "explanation": "А. Эванс руководил раскопками, Э. Кобер составила сетку знаков, М. Вентрис установил язык надписей.",
+   "explanation": "В плане намечают ход работы, материал собирают для анализа, источник отмечают для каждого примера.",
    "source": "Тема 2, раздел III"
   },
   {
    "id": "t2-28",
    "block": 3,
    "type": "single",
-   "prompt": "На каком языке написаны таблички линейного письма Б?",
+   "prompt": "Как называется предварительный вариант текста научной работы?",
    "options": [
-    "На латинском",
-    "На греческом",
-    "На этрусском",
-    "На финикийском"
+    "Аннотация",
+    "Рецензия",
+    "Черновик",
+    "Отзыв"
    ],
-   "correct": 1,
-   "explanation": "При расшифровке линейного письма Б удалось установить греческий язык надписей.",
+   "correct": 2,
+   "explanation": "Черновиком называют первоначальный вариант текста, подготовленный для дальнейшей правки.",
    "source": "Тема 2, раздел III"
   },
   {
    "id": "t2-29",
    "block": 3,
    "type": "multi",
-   "prompt": "Выберите две распространённые ошибки при планировании исследования.",
+   "prompt": "Выберите два критерия научной оценки выводов исследования.",
    "options": [
-    "Определение границ темы",
-    "Недооценка времени на работу",
-    "Учёт опыта прошлых работ",
-    "Бесконтрольное расширение задачи"
+    "Связь с исследовательским вопросом",
+    "Количество предложений в выводах",
+    "Обоснованность собранным материалом",
+    "Число употреблённых терминов"
    ],
    "correct": [
-    1,
-    3
+    0,
+    2
    ],
-   "explanation": "При планировании исследователи порой отводят слишком мало времени и чрезмерно расширяют границы работы.",
+   "explanation": "При оценке выводов проверяют, получен ли ответ на вопрос исследования и достаточно ли он обоснован.",
    "source": "Тема 2, раздел III"
   },
   {
@@ -712,7 +710,7 @@ const ICONCOLORS={telegram:['#087eb9','#e0f3fc'],book:['#aa593b','#fff0d7'],card
 const icon=n=>{const c=ICONCOLORS[n]||ICONCOLORS.book;return `<svg class="icon icon-${n}" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><rect x="0" y="0" width="28" height="28" rx="6" fill="${c[1]}" stroke="none"/><g transform="translate(2 2)" stroke="${c[0]}">${ICONS[n]||ICONS.book}</g></svg>`};
 document.querySelectorAll('[data-icon]').forEach(el=>el.outerHTML=icon(el.dataset.icon));
 
-const BANK=JSON.parse(document.getElementById('bank').textContent), Q=BANK.questions, byId=Object.fromEntries(Q.map(q=>[q.id,q])), KEY='metod-theme2-v2';
+const BANK=JSON.parse(document.getElementById('bank').textContent), Q=BANK.questions, byId=Object.fromEntries(Q.map(q=>[q.id,q])), KEY='metod-theme2-v3';
 const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const uid=()=>globalThis.crypto?.randomUUID?.()||'attempt-'+Date.now()+'-'+Math.random().toString(36).slice(2);
